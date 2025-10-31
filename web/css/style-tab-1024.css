@@ -1,0 +1,13 @@
+@media (max-width:1024px){
+    .pc-slide{display: none;}
+    .mobile-slide{display:none;}
+    .tab-slide{display: block;}
+    .news-list li a{
+    font-weight: var(--font-strong);
+    max-width: 300px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: var();
+}
+}
